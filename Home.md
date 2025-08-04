@@ -4,3 +4,4 @@ A few useful notes on my `nvim` journey
 * [Better globals for lua development](https://github.com/bdatko/nvim/wiki/Better-globals-for-lua-development)
 * [basedpyright Investigation 000](https://github.com/bdatko/nvim/wiki/basedpyright-Investigation-000)
 * [Tips from _the Viminator_](https://github.com/bdatko/nvim/wiki/Commands-tips-from-the-Viminator)
+* [Delete up to the next word, including the first character](https://github.com/bdatko/nvim/wiki/Delete-up-to-the-next-word,-including-the-first-character)
