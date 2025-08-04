@@ -5,6 +5,14 @@ Where are the config files from `lspconfig` on my local system? Don't I have a r
 - `<Space>fa` ≡ `[F]ind [A]ll plugins`
 - the above will show a `telescope` searching over the directory `.local/share/nvim/lazy/nvim-lspconfig`
 
+Adding `basedpyright` to my `nvim` setup, want to see what the defaults are
+
+| [`nvim-lspconfig`](https://github.com/neovim/nvim-lspconfig/blob/master/doc/configs.md#basedpyright)  | [`basedpyright` docs default](https://docs.basedpyright.com/latest/configuration/config-files/#environment-options)  |
+|---|---|
+| `basedpyright.analysis.diagnosticMode = "openFilesOnly"`  | `"openFilesOnly"`  |
+| `basedpyright.analysis.autoSearchPaths = true` |  `true` |
+| `basedpyright.analysis. useLibraryCodeForTypes = true` |  `true` |
+
 
 ## Examples
 Found some relevant hits when searching for examples:
@@ -27,4 +35,3 @@ Google search: "basedpyright" neovim config
 * [nvim-lspconfig: Pyright configuration issues](https://www.reddit.com/r/neovim/comments/1fa4mt4/nvimlspconfig_pyright_configuration_issues/)
 
 * [BASEDPYRIGHT AND NEOVIM](https://kushaldas.in/posts/basedpyright-and-neovim.html)
-
