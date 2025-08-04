@@ -5,3 +5,4 @@ A few useful notes on my `nvim` journey
 * [basedpyright Investigation 000](https://github.com/bdatko/nvim/wiki/basedpyright-Investigation-000)
 * [Tips from _the Viminator_](https://github.com/bdatko/nvim/wiki/Commands-tips-from-the-Viminator)
 * [Delete up to the next word, including the first character](https://github.com/bdatko/nvim/wiki/Delete-up-to-the-next-word,-including-the-first-character)
+* [Notes on Neovim Builtin LSP Setup Guide](https://github.com/bdatko/nvim/wiki/Notes-on-Neovim-Builtin-LSP-Setup-Guide)
