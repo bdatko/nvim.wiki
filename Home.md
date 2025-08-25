@@ -7,3 +7,4 @@ A few useful notes on my `nvim` journey
 * [Delete up to the next word, including the first character](https://github.com/bdatko/nvim/wiki/Delete-up-to-the-next-word,-including-the-first-character)
 * [Notes on Neovim Builtin LSP Setup Guide](https://github.com/bdatko/nvim/wiki/Notes-on-Neovim-Builtin-LSP-Setup-Guide)
 * [Notes on LSP in Neovim (with like 3 lines of code)](https://github.com/bdatko/nvim/wiki/Notes-on-LSP-in-Neovim-(with-like-3-lines-of-code))
+* [How do you focus the current window with a lot splits?](https://github.com/bdatko/nvim/wiki/Make-the-current-window-the-only-one-on-the-screen-%E2%80%90-I-can-never-remember)
