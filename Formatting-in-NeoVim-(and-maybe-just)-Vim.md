@@ -64,7 +64,7 @@ Also learned the command `:echo &formatexpr` <-- all of this is vim script and t
 # perplexity search
 Searched: When using NeoVim do I need to have a separate keymap for selective formatting Does gq or gw use vim.lsp.buf.format? What are the implementation for gq or gw?
 
-No, NeoVim does not automatically use vim.lsp.buf.format with gq/gw unless configured; by default, gq and gw use the formatexpr option, which may invoke LSP formatting if set up, but you often need a separate keymap to directly map selective formatting to vim.lsp.buf.format.
+No, NeoVim does not automatically use `vim.lsp.buf.format` with `gq`/`gw` unless configured; by default, `gq` and `gw` use the `formatexpr` option, which may invoke LSP formatting if set up, but you often need a separate keymap to directly map selective formatting to `vim.lsp.buf.format`.
 * [A guide on Neovim's LSP client](https://vonheikemen.github.io/devlog/tools/neovim-lsp-client-guide/)
 * [LSP configuration](https://lsp-zero.netlify.app/docs/language-server-configuration.html)
 * [Avoiding LSP formatting conflicts](https://github.com/nvimtools/none-ls.nvim/wiki/Avoiding-LSP-formatting-conflicts)
