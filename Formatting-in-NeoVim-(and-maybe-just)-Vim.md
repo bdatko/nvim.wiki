@@ -52,10 +52,10 @@ Also learned the command `:echo &formatexpr` <-- all of this is vim script and t
 "Options as variables" - Learn Vimscript the Hard Way
 * Using an ampersand in front of of a name tells Vim that you're referring to the option, not a variable that happens to have the same name
 
-"Format a `text-object/motion` using LSP" from neovim discourse
+# "Format a `text-object/motion` using LSP" from neovim discourse
 * someone notes: `formatexpr` is already mapped to `vim.lsp.formatexpr()` which leverages the `vim.lsp.buf.format(opts)`
 * not sure where this is documented but this sounds reasonable
 
-Some useful `gq` commands / pattern
+# Some useful `gq` commands / pattern
 * `gggqG` - from `user_10.txt` - `gg` takes you to the first line, `gq` is the format operator and `G` the motion that jumps to the last line
 * `gqq` - Format the current line. If you add a count format that many lines
