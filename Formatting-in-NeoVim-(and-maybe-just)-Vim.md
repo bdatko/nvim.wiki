@@ -78,7 +78,7 @@ By default, `gq` and `gw` in NeoVim are used for formatting text according to th
 * [LSP configuration](https://lsp-zero.netlify.app/docs/language-server-configuration.html)
 * [A guide on Neovim's LSP client](https://vonheikemen.github.io/devlog/tools/neovim-lsp-client-guide/)
 
-For reliable and selective formatting (such as formatting only the current selection), most NeoVim users create a custom keymap that directly calls vim.lsp.buf.format({ async = true }) for the buffer or selection. This method ensures that formatting is handled by the LSP, bypassing potential conflicts or inactions from formatexpr/gq/gw defaults :
+For reliable and selective formatting (such as formatting only the current selection), most NeoVim users create a custom keymap that directly calls `vim.lsp.buf.format({ async = true })` for the buffer or selection. This method ensures that formatting is handled by the LSP, bypassing potential conflicts or inactions from `formatexpr`/`gq`/`gw` defaults :
 
 * Example keymap:
 ```lua
@@ -87,20 +87,20 @@ vim.keymap.set({'n', 'x'}, 'gq', function()
 end, { buffer = event.buf })
 ```
 
-This setup allows gq (in normal and visual mode) to use LSP formatting for the selected text or buffer.
+This setup allows `gq` (in normal and visual mode) to use LSP formatting for the selected text or buffer.
 * [LSP configuration](https://lsp-zero.netlify.app/docs/language-server-configuration.html)
 
 ## `gq`/`gw` Implementation Details
-* gq generally calls the internal Vim/NeoVim formatting based on formatexpr (often used for text reformatting, such as line wrapping in markdown). [reference 1](https://www.reddit.com/r/neovim/comments/11biinx/format_selection_instead_of_entire_file/), [reference 2](https://neovim.io/doc/user/options.html)
-* If LSP is configured and provides formatting, formatexpr can be set to the LSP handler, which means gq will use LSP formatting for the selected range. [Avoiding LSP formatting conflicts](https://github.com/nvimtools/none-ls.nvim/wiki/Avoiding-LSP-formatting-conflicts)
+* `gq` generally calls the internal Vim/NeoVim formatting based on `formatexpr` (often used for text reformatting, such as line wrapping in markdown). [reference 1](https://www.reddit.com/r/neovim/comments/11biinx/format_selection_instead_of_entire_file/), [reference 2](https://neovim.io/doc/user/options.html)
+* If LSP is configured and provides formatting, `formatexpr` can be set to the LSP handler, which means `gq` will use LSP formatting for the selected range. [Avoiding LSP formatting conflicts](https://github.com/nvimtools/none-ls.nvim/wiki/Avoiding-LSP-formatting-conflicts)
 * gw works similarly to gq: it is often just an alias for reformatting text with the selected method, based on current buffer options. [reference](https://neovim.io/doc/user/options.html)
 
 ## Recommendations for Selective Formatting
-* Set a specific keymap (e.g., gq in visual mode) to run vim.lsp.buf.format() for formatting selections, rather than relying solely on default behavior. [reference 1](https://lsp-zero.netlify.app/docs/language-server-configuration.html), [reference 2](https://vonheikemen.github.io/devlog/tools/neovim-lsp-client-guide/)
+* Set a specific keymap (e.g., `gq` in visual mode) to run `vim.lsp.buf.format()` for formatting selections, rather than relying solely on default behavior. [reference 1](https://lsp-zero.netlify.app/docs/language-server-configuration.html), [reference 2](https://vonheikemen.github.io/devlog/tools/neovim-lsp-client-guide/)
 * This provides more predictable and configurable results, especially with multiple language servers or plugin conflicts. [reference 1](https://github.com/nvimtools/none-ls.nvim/wiki/Avoiding-LSP-formatting-conflicts)
 
 ## In summary:
-gq/gw do not inherently use vim.lsp.buf.format without explicit configuration; for robust selective formatting with NeoVim's LSP, mapping a key (such as gq) to vim.lsp.buf.format is recommended, and gq/gw default to formatexpr, which only uses LSP formatting if set to the correct handler.
+`gq`/`gw` do not inherently use `vim.lsp.buf.format` without explicit configuration; for robust selective formatting with NeoVim's LSP, mapping a key (such as `gq`) to `vim.lsp.buf.format` is recommended, and `gq`/`gw` default to `formatexpr`, which only uses LSP formatting if set to the correct handler.
 * [Format selection instead of entire file?](https://www.reddit.com/r/neovim/comments/11biinx/format_selection_instead_of_entire_file/(
 * [LSP default formatexpr is opt-out instead of opt-in #22611](https://github.com/neovim/neovim/issues/22611)
 * [Options](https://neovim.io/doc/user/options.html#options)
