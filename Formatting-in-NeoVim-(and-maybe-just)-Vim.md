@@ -101,7 +101,7 @@ This setup allows `gq` (in normal and visual mode) to use LSP formatting for the
 
 ## In summary:
 `gq`/`gw` do not inherently use `vim.lsp.buf.format` without explicit configuration; for robust selective formatting with NeoVim's LSP, mapping a key (such as `gq`) to `vim.lsp.buf.format` is recommended, and `gq`/`gw` default to `formatexpr`, which only uses LSP formatting if set to the correct handler.
-* [Format selection instead of entire file?](https://www.reddit.com/r/neovim/comments/11biinx/format_selection_instead_of_entire_file/(
+* [Format selection instead of entire file?](https://www.reddit.com/r/neovim/comments/11biinx/format_selection_instead_of_entire_file/)
 * [LSP default formatexpr is opt-out instead of opt-in #22611](https://github.com/neovim/neovim/issues/22611)
 * [Options](https://neovim.io/doc/user/options.html#options)
 * [A guide on Neovim's LSP client](https://vonheikemen.github.io/devlog/tools/neovim-lsp-client-guide/)
