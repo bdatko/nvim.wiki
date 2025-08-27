@@ -10,3 +10,4 @@ A few useful notes on my `nvim` journey
 * [How do you focus the current window with a lot splits?](https://github.com/bdatko/nvim/wiki/Make-the-current-window-the-only-one-on-the-screen-%E2%80%90-I-can-never-remember)
 * [Make the current window the only one on the screen ‐ I can never remember](https://github.com/bdatko/nvim/wiki/Make-the-current-window-the-only-one-on-the-screen-%E2%80%90-I-can-never-remember)
 * [lsp-defaults](https://github.com/bdatko/nvim/wiki/lsp%E2%80%90defaults)
+* [Formatting in NeoVim (and maybe just) Vim](https://github.com/bdatko/nvim/wiki/Formatting-in-NeoVim-(and-maybe-just)-Vim)
