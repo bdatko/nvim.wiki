@@ -18,3 +18,10 @@ w/o `masion` you only need `lsp config`
 * `:help ins-completion` --> `omni` completion `<C-x C-o>`
 
 Should also lookup `<C-]>`
+
+Google search: neovim C-]
+* [CTRL-] is the default telnet escape key.](https://neovim.io/doc/user/tagsrch.html#CTRL-%5D)
+
+Google AI search result
+> In Neovim, C-] (Control + Right Square Bracket) is a standard Vim/Neovim keybinding used to jump to the definition of a tag.
+This command is particularly useful in programming contexts, especially when working with C, C++, or other languages where you might define functions, variables, or data structures in one location and use them in many others.
